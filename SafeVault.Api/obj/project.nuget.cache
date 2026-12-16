@@ -1,0 +1,43 @@
+{
+  "version": 2,
+  "dgSpecHash": "QA77z3kO7Rg=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Krishnapal_Panwar\\source\\localProjects\\SafeVault\\SafeVault.Api\\SafeVault.Api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Krishnapal_Panwar\\.nuget\\packages\\bcrypt.net-next\\4.2.0\\bcrypt.net-next.4.2.0.nupkg.sha512",
+    "C:\\Users\\Krishnapal_Panwar\\.nuget\\packages\\microsoft.aspnetcore.openapi\\11.0.0\\microsoft.aspnetcore.openapi.11.0.0.nupkg.sha512",
+    "C:\\Users\\Krishnapal_Panwar\\.nuget\\packages\\microsoft.bcl.cryptography\\10.0.15\\microsoft.bcl.cryptography.10.0.15.nupkg.sha512",
+    "C:\\Users\\Krishnapal_Panwar\\.nuget\\packages\\microsoft.data.sqlclient\\8.0.0\\microsoft.data.sqlclient.8.0.0.nupkg.sha512",
+    "C:\\Users\\Krishnapal_Panwar\\.nuget\\packages\\microsoft.data.sqlclient.extensions.abstractions\\8.0.0\\microsoft.data.sqlclient.extensions.abstractions.8.0.0.nupkg.sha512",
+    "C:\\Users\\Krishnapal_Panwar\\.nuget\\packages\\microsoft.data.sqlclient.internal.logging\\8.0.0\\microsoft.data.sqlclient.internal.logging.8.0.0.nupkg.sha512",
+    "C:\\Users\\Krishnapal_Panwar\\.nuget\\packages\\microsoft.data.sqlclient.sni.runtime\\8.0.0\\microsoft.data.sqlclient.sni.runtime.8.0.0.nupkg.sha512",
+    "C:\\Users\\Krishnapal_Panwar\\.nuget\\packages\\microsoft.openapi\\3.11.0\\microsoft.openapi.3.11.0.nupkg.sha512",
+    "C:\\Users\\Krishnapal_Panwar\\.nuget\\packages\\microsoft.sqlserver.server\\1.0.0\\microsoft.sqlserver.server.1.0.0.nupkg.sha512",
+    "C:\\Users\\Krishnapal_Panwar\\.nuget\\packages\\mysqlconnector\\3.0.0\\mysqlconnector.3.0.0.nupkg.sha512",
+    "C:\\Users\\Krishnapal_Panwar\\.nuget\\packages\\system.configuration.configurationmanager\\10.0.15\\system.configuration.configurationmanager.10.0.15.nupkg.sha512",
+    "C:\\Users\\Krishnapal_Panwar\\.nuget\\packages\\system.security.cryptography.protecteddata\\10.0.15\\system.security.cryptography.protecteddata.10.0.15.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1900",
+      "level": "Warning",
+      "message": "Error occurred while getting package vulnerability data: Unable to load the service index for source https://kcoj.pkgs.visualstudio.com/DefaultCollection/_packaging/KYeCourts/nuget/v3/index.json.",
+      "projectPath": "C:\\Users\\Krishnapal_Panwar\\source\\localProjects\\SafeVault\\SafeVault.Api\\SafeVault.Api.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\Krishnapal_Panwar\\source\\localProjects\\SafeVault\\SafeVault.Api\\SafeVault.Api.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "Package 'Microsoft.Bcl.Cryptography' 10.0.15 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg",
+      "projectPath": "C:\\Users\\Krishnapal_Panwar\\source\\localProjects\\SafeVault\\SafeVault.Api\\SafeVault.Api.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\Krishnapal_Panwar\\source\\localProjects\\SafeVault\\SafeVault.Api\\SafeVault.Api.csproj",
+      "libraryId": "Microsoft.Bcl.Cryptography",
+      "targetGraphs": [
+        "net11.0"
+      ]
+    }
+  ]
+}
